@@ -1,0 +1,96 @@
+:root {
+    --primary-color: #007bff;
+    --dark-bg: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: rgba(0,0,0,0.8);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1920x1080');
+    background-size: cover;
+}
+
+.hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+
+.btn {
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.primary { background: var(--primary-color); color: white; }
+.secondary { border: 1px solid white; color: white; }
+
+.container { padding: 80px 10%; }
+.section-title { text-align: center; margin-bottom: 50px; font-size: 2rem; color: var(--primary-color); }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.project-card:hover { transform: translateY(-10px); }
+.project-info { padding: 20px; }
+.tech { color: #888; font-size: 0.9rem; margin-bottom: 10px; }
+
+.project-links a {
+    color: var(--primary-color);
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 0.9rem;
+}
+
+.dark-bg { background: #0a0a0a; padding: 80px 10%; }
+.skills-wrapper { display: flex; justify-content: space-around; flex-wrap: wrap; }
+.skill-category { margin: 20px; }
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #000;
+}
+
+.social { margin-top: 20px; font-size: 1.5rem; }
+.social a { color: white; margin: 0 10px; }
